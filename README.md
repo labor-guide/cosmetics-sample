@@ -3,7 +3,7 @@
 김상순 님(IroKAI Lab)이 와인바 샘플(`projects/winebar-sample/`), 건축 사무실 샘플(`projects/architecture-sample/`)에 이어 **화장품 샘플 페이지**로 새로 만든 완성본입니다.
 기존 두 샘플의 틀(사진 중심 구성, 16개 언어, 하단 '기획자 김상순' 크레딧, GEO 구조)을 이어 가되, 김상순 님 지시대로 색을 **거의 흰색에 가까운 아주 연한 핑크(맑고 깨끗한 피부의 방향)** 로 바꾸고, **캠페인 화보·영상**과 **복제 방지**를 더했습니다.
 
-- 이 폴더 안에만 있습니다. **외부 배포·GitHub push·`kimsangsoon.com` 수정은 하지 않았습니다.**
+- **2026-12-30 배포 완료**: `https://labor-guide.github.io/cosmetics-sample/` (저장소 `labor-guide/cosmetics-sample`, 공개, GitHub Pages main / root). `kimsangsoon.com` 은 수정하지 않았습니다.
 - 브랜드명 **윤슬 YOUNSEUL** 은 임시 이름입니다. 다른 이름으로 바꾸고 싶으시면 말씀해 주세요(i18n 문구·JSON-LD·README만 일괄 교체하면 됩니다).
 - 제품·가격·용량·성분·수치·주소·시간·답변은 **모두 가상·예시**입니다. 실제 회사·제품이 아닙니다.
 
@@ -63,7 +63,7 @@
 - `llms.txt` — 브랜드·라인 제품 9종 표·성분 6종·고민별 표·루틴·FAQ 10문항·앵커·색인 파일을 AI 읽기용으로 요약
 - 이미지 `alt`: 구체적 설명(예: "연한 핑크 배경 위에 나란히 놓인 화이트 드로퍼 스킨케어 병 세 개 — 윤슬 대표 제품 사진")
 
-> **검색 콘솔 등록은 배포 뒤에**: canonical·og:url·sitemap·robots·llms.txt 안의 주소는 `https://labor-guide.github.io/cosmetics-sample/` 를 가정한 **예상 배포 주소**입니다(앞선 두 샘플의 `labor-guide.github.io/<이름>/` 패턴). 실제 배포 위치가 다르면 이 주소들을 바꾼 뒤 Google Search Console·네이버 서치어드바이저·빙 웹마스터에 `sitemap.xml`을 등록하면 됩니다.
+> **검색 콘솔 등록**: canonical·og:url·sitemap·robots·llms.txt 안의 주소는 실제 배포 주소 `https://labor-guide.github.io/cosmetics-sample/` 와 일치합니다(치환 없음). Google Search Console·네이버 서치어드바이저·빙 웹마스터에 `sitemap.xml`을 등록하면 됩니다.
 
 ## 16개 언어
 한국어(ko) · English(en) · 日本語(ja) · 中文(zh, 간체) · Español(es) · Tiếng Việt(vi) · ไทย(th) · Bahasa Indonesia(id) · Tagalog(tl) · العربية(ar) · Deutsch(de) · Français(fr) · Português(pt) · Русский(ru) · हिन्दी(hi) · Türkçe(tr)
@@ -156,10 +156,10 @@ projects/cosmetics-sample/
 └─ README.md
 ```
 
-## 배포 제안 (아직 하지 않음 — 사용자 확인 필요)
-- 앞선 두 샘플처럼 **`labor-guide` 조직에 새 레포 `cosmetics-sample`** 이 필요합니다. 레포 생성은 사용자 계정에 새 공개 저장소가 생기는 일이라 **사용자 확인 뒤에** 진행하세요.
-- 확인되면: `cd projects/cosmetics-sample && git init && git add -A && git commit -m "화장품 샘플 페이지 (윤슬 YOUNSEUL) 16개 언어·GEO" && git branch -M main && git remote add origin https://github.com/labor-guide/cosmetics-sample.git && git push -u origin main` → GitHub Pages(main / root) 활성화 → `https://labor-guide.github.io/cosmetics-sample/` 로 열립니다.
-- canonical·hreflang·og:url·sitemap·robots·llms.txt 의 주소가 이 예상 주소로 되어 있습니다. 실제 레포·경로가 다르면 일괄 치환이 필요합니다.
+## 배포 (완료 — 2026-12-30)
+- 저장소: `labor-guide/cosmetics-sample` (공개) · 커밋 `6c1127c27f17037eb21e8aa81d28ccdd243cf1d5` · GitHub Pages main / root · HTTPS 강제
+- 주소: `https://labor-guide.github.io/cosmetics-sample/` (200)
+- canonical·hreflang·og:url·sitemap·robots·llms.txt 의 주소가 이 배포 주소 기준 그대로입니다(일괄 치환 없음).
 
 ## 샘플·가상 정보 안내
 - 브랜드 **윤슬 YOUNSEUL**(임시 이름)과 제품 9종·가격·용량·성분 설명·수치(2021·3·9)·루틴·FAQ 답변은 **모두 예시**입니다.
