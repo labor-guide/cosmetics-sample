@@ -18,9 +18,9 @@
 2. **헤더** — 윤슬 YOUNSEUL 로고, 메뉴 6개(브랜드·캠페인·제품·성분 가이드·자주 묻는 질문·매장·쇼핑), 16개 언어 선택기(작은 드롭다운 4×4 그리드), `제품 문의` 버튼
 3. **Hero(첫 화면)** — 연한 핑크 바탕. 왼쪽에 태그라인 `스킨케어 · 메이크업 — 서울`, 제목 "맑은 피부에, 빛을 담습니다", 소개 문구(산소 같은 촉촉함), 버튼 2개 / 오른쪽에 대표 제품 사진과 `YOUNSEUL · SEOUL · SAMPLE` 배지
 4. **브랜드 이야기** — "피부가 맑아지면, 하루가 맑아집니다" + 사진 3장 + 3원칙(순한 처방·맑은 빛·가벼운 사용감) + 예시 수치 3개(2021 / 3 / 9, 모두 예시 표기)
-5. **캠페인 — 물빛 캠페인 "산소 같은 촉촉함, 윤슬"** — **김상순 님 제공 화보**(물속 버블, 넓게) + **김상순 님 제공 5초 세로 영상**(손에 윤슬 제품을 든 물속 컷, 9:16 작은 카드, `autoplay muted loop playsinline`, 무음 자동 반복) + "사진 제공 · 김상순 님" 표기
+5. **캠페인 — 물빛 캠페인 "산소 같은 촉촉함, 윤슬"** — **김상순 님 제공 화보**(물속 버블, 넓게) + **김상순 님 제공 5초 세로 영상**(손에 윤슬 제품을 든 물속 컷, 9:16 작은 카드, `autoplay muted loop playsinline`, 무음 자동 반복) + "사진 제공 · 김상순 님" 표기. **2026-12-30 김상순 님 지시("너무 크다")로 크기만 축소**: `.camp-grid` 최대 폭 780px(가운데 정렬), 화보 카드 16:10, 영상 카드 최대 197×350px, 모바일은 화보 4:3·최대 340px, 영상 최대 186×330px. 사진·영상 파일(`campaign-bubble.jpg`, `campaign-video.mp4`, `campaign-video-poster.jpg`)은 그대로 유지.
 6. **라인별 제품** — 탭 3개(이슬·수분 / 윤슬·광채 / 물들·색조), 탭마다 라인 사진 1장 + 소개 + 제품 카드 3장(이름·간단 소개·용량·가격 예시) = **제품 9종**
-7. **성분·피부 고민 가이드 (GEO)** — 주요 성분 사전 6종(나이아신아마이드·히알루론산·세라마이드·판테놀·펩타이드·병풀) + **피부 고민별 추천 라인 표 5행**(고민·추천 라인·추천 제품) + **매일의 3단계 루틴**
+7. **성분·피부 고민 가이드 (GEO)** — 주요 성분 사전 6종(나이아신아마이드·히알루론산·세라마이드·판테놀·펩타이드·병풀) + **산소(O₂) 항목**(김상순 님 지시 "화장품에 산소가 들어가야 돼" — 산소 자료가 오기 전까지 문구 수준의 샘플 항목 `guide.oxn`·`guide.oxd`, 16개 언어, 성분 그리드 맨 아래 가로 전체 카드) + **피부 고민별 추천 라인 표 5행**(고민·추천 라인·추천 제품) + **매일의 3단계 루틴**
 8. **자주 묻는 질문 (GEO)** — 질문 10개를 H3 질문 + 단답형 답변으로 화면에 표시
 9. **매장·쇼핑** — 매장 주소·운영시간·전화·온라인 스토어·제품 상담·오시는 길 모두 '준비 중 / 샘플' 자리표시자, 매장 사진 2장, `문의` 버튼(→ kimsangsoon.com)
 10. **Footer** — 한 줄 태그라인, 언어 16개 버튼, © 2026 IroKAI Lab · 샘플 페이지, 사진 출처 안내, 맨 위로, **`이 페이지의 디자인·문구·사진의 무단 복제를 금합니다. © 이로운 K.AI Lab`**, **`기획자 김상순 · 문의 kimsangsoon.com`** (16개 언어 모두 — 이름은 번역하지 않음)
@@ -80,31 +80,31 @@
 - **김상순 님 제공 화보 1장**은 steering 지시대로 `attachments/2026-12-30/file_000000001ff48206993ec09d2d92407e-03057a55fb8a459ea10f066ade024dc3.jpg` → `img/campaign-bubble.jpg` 로 복사해 캠페인 메인 컷으로 넓게 썼고, 페이지에서는 **"사진 제공 · 김상순 님"** 으로 표기합니다(외부 사진가 아님).
 - **"너무 나 같지 않다"고 하신 사진**(`file_0000000046848230…`)은 쓰지 않았습니다.
 - **캠페인 영상**: 처음 만든 `2026-12-30_화장품_물빛광고_5초.mp4`(첫 사진 기준)는 쓰지 않기로 하셔서 넣지 않았고, 새로 만든 **`downloads/2026-12-30_화장품_손에제품_광고_5초.mp4`**(손에 윤슬 제품을 든 5초·720×1280·9:16 세로)를 `img/campaign-video.mp4` 로 복사해 캠페인 섹션의 작은 세로 카드로 넣었습니다. `autoplay muted loop playsinline`(무음 자동 반복), poster는 `downloads/2026-12-30_화장품_광화보_손에_제품.png` → `img/campaign-video-poster.jpg`.
-- 참고: Pexels 실사 사진 일부에는 다른 업체의 용기 라벨(예: miyolo, BESOMA 등)이 사진 속에 찍혀 있습니다. 레이아웃용 샘플 사진이므로 그대로 두었고, 실제 브랜드로 쓸 때는 자체 제품 촬영으로 바꾸면 됩니다.
-- Pexels 사진 페이지에는 EXIF 작가명이 있는 사진만 작가명을 적었고(5장), 나머지는 "Pexels 기여자 (사진 페이지 참조)"와 사진 페이지 주소를 기록했습니다.
+- **사진 교체 (2026-12-30)**: 김상순 님 지시("왜 이렇게 안 예쁘지? 사진이 별론데" → "싹 다 예쁜 걸로 바꿔 줘야지")로 스톡 사진 20장을 **전부 새 사진**으로 교체했습니다. 흰·연핑크·클리어 글라스의 밝고 고급스러운 컷으로 골랐고, **18장은 타 브랜드 라벨이 없는 사진**으로 골랐습니다. 캠페인 화보·5초 영상(`campaign-bubble.jpg`, `campaign-video.mp4`, `campaign-video-poster.jpg`)은 김상순 님 제공 컷이므로 그대로 두었습니다. 이후 김상순 님이 사진 2장을 직접 골라 배치를 바꿨습니다: **hero = 물방울 튀는 핑크 펌프·크림 두 개(Pexels 24602075, BESOMA 라벨 보임)**, **line-dew = 연핑크 배경 드로퍼 앰플 세 병(Pexels 4173383, miSolo 라벨 보임)** — 두 장 모두 김상순 님 선택이고, 물방울 사진은 워터마크가 찍힌 캡처 대신 원본 Pexels 파일을 썼습니다.
+- 사진가 이름은 Pexels 사진 페이지 기준으로 20장 모두 기록했습니다. 미리보기 시트: `downloads/화장품샘플_사진교체_시트.png`.
 
 | 파일 | 쓰임 | 사진가/제공 | Photo ID | 크기 | 원본/페이지 |
 |---|---|---|---|---|---|
-| `img/hero.jpg` | hero | Álvaro Negrillo | `4173383` | 2000×2000 | [원본](https://images.pexels.com/photos/4173383/pexels-photo-4173383.jpeg) · [페이지](https://www.pexels.com/photo/4173383/) |
-| `img/about-1.jpg` | about | Pexels 기여자 (사진 페이지 참조) | `27544691` | 1200×672 | [원본](https://images.pexels.com/photos/27544691/pexels-photo-27544691.jpeg) · [페이지](https://www.pexels.com/photo/27544691/) |
-| `img/about-2.jpg` | about | Pexels 기여자 (사진 페이지 참조) | `7691161` | 1200×1800 | [원본](https://images.pexels.com/photos/7691161/pexels-photo-7691161.jpeg) · [페이지](https://www.pexels.com/photo/7691161/) |
-| `img/about-3.jpg` | about | Pexels 기여자 (사진 페이지 참조) | `15930069` | 1200×1500 | [원본](https://images.pexels.com/photos/15930069/pexels-photo-15930069.jpeg) · [페이지](https://www.pexels.com/photo/15930069/) |
-| `img/line-dew.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `24602075` | 1300×1625 | [원본](https://images.pexels.com/photos/24602075/pexels-photo-24602075.jpeg) · [페이지](https://www.pexels.com/photo/24602075/) |
-| `img/line-glow.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `15930068` | 1300×1625 | [원본](https://images.pexels.com/photos/15930068/pexels-photo-15930068.jpeg) · [페이지](https://www.pexels.com/photo/15930068/) |
+| `img/hero.jpg` | hero | Moni Rathnak | `24602075` | 2000×2000 | [원본](https://images.pexels.com/photos/24602075/pexels-photo-24602075.jpeg) · [페이지](https://www.pexels.com/photo/24602075/) |
+| `img/about-1.jpg` | about | Andy Lee | `29098712` | 1200×1800 | [원본](https://images.pexels.com/photos/29098712/pexels-photo-29098712.jpeg) · [페이지](https://www.pexels.com/photo/29098712/) |
+| `img/about-2.jpg` | about | Artem Podrez | `6801176` | 1200×960 | [원본](https://images.pexels.com/photos/6801176/pexels-photo-6801176.jpeg) · [페이지](https://www.pexels.com/photo/6801176/) |
+| `img/about-3.jpg` | about | Karolina Grabowska | `4041386` | 1200×800 | [원본](https://images.pexels.com/photos/4041386/pexels-photo-4041386.jpeg) · [페이지](https://www.pexels.com/photo/4041386/) |
+| `img/line-dew.jpg` | products | Misolo Cosmetic | `4173383` | 1300×1625 | [원본](https://images.pexels.com/photos/4173383/pexels-photo-4173383.jpeg) · [페이지](https://www.pexels.com/photo/4173383/) |
+| `img/line-glow.jpg` | products | Olga Volkovitskaia | `10819538` | 1300×1625 | [원본](https://images.pexels.com/photos/10819538/pexels-photo-10819538.jpeg) · [페이지](https://www.pexels.com/photo/10819538/) |
 | `img/line-color.jpg` | products | Iaroslav Danylchenko | `7256145` | 1300×1950 | [원본](https://images.pexels.com/photos/7256145/pexels-photo-7256145.jpeg) · [페이지](https://www.pexels.com/photo/7256145/) |
-| `img/prod-toner.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `14473396` | 1000×1778 | [원본](https://images.pexels.com/photos/14473396/pexels-photo-14473396.jpeg) · [페이지](https://www.pexels.com/photo/14473396/) |
-| `img/prod-serum.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `6690885` | 1000×1500 | [원본](https://images.pexels.com/photos/6690885/pexels-photo-6690885.jpeg) · [페이지](https://www.pexels.com/photo/6690885/) |
-| `img/prod-cream.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `15930072` | 1000×1250 | [원본](https://images.pexels.com/photos/15930072/pexels-photo-15930072.jpeg) · [페이지](https://www.pexels.com/photo/15930072/) |
-| `img/prod-glowserum.jpg` | products | Álvaro Negrillo | `4841460` | 1000×1000 | [원본](https://images.pexels.com/photos/4841460/pexels-photo-4841460.jpeg) · [페이지](https://www.pexels.com/photo/4841460/) |
-| `img/prod-firming.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `36375310` | 1000×1500 | [원본](https://images.pexels.com/photos/36375310/pexels-photo-36375310.jpeg) · [페이지](https://www.pexels.com/photo/36375310/) |
-| `img/prod-eye.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `24602069` | 1000×1250 | [원본](https://images.pexels.com/photos/24602069/pexels-photo-24602069.jpeg) · [페이지](https://www.pexels.com/photo/24602069/) |
-| `img/prod-lip.jpg` | products | Iaroslav Danylchenko | `7256136` | 1000×1500 | [원본](https://images.pexels.com/photos/7256136/pexels-photo-7256136.jpeg) · [페이지](https://www.pexels.com/photo/7256136/) |
-| `img/prod-found.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `14311551` | 1000×1778 | [원본](https://images.pexels.com/photos/14311551/pexels-photo-14311551.jpeg) · [페이지](https://www.pexels.com/photo/14311551/) |
-| `img/prod-blush.jpg` | products | Pexels 기여자 (사진 페이지 참조) | `2533266` | 1000×677 | [원본](https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg) · [페이지](https://www.pexels.com/photo/2533266/) |
-| `img/guide-texture.jpg` | guide | Pexels 기여자 (사진 페이지 참조) | `3695378` | 1600×2400 | [원본](https://images.pexels.com/photos/3695378/pexels-photo-3695378.jpeg) · [페이지](https://www.pexels.com/photo/3695378/) |
-| `img/guide-ingredients.jpg` | guide | Pexels 기여자 (사진 페이지 참조) | `6690234` | 1200×800 | [원본](https://images.pexels.com/photos/6690234/pexels-photo-6690234.jpeg) · [페이지](https://www.pexels.com/photo/6690234/) |
-| `img/visit-1.jpg` | visit | MAXArtbovich | `13068364` | 1200×801 | [원본](https://images.pexels.com/photos/13068364/pexels-photo-13068364.jpeg) · [페이지](https://www.pexels.com/photo/13068364/) |
-| `img/visit-2.jpg` | visit | MAXArtbovich | `13068378` | 1200×801 | [원본](https://images.pexels.com/photos/13068378/pexels-photo-13068378.jpeg) · [페이지](https://www.pexels.com/photo/13068378/) |
+| `img/prod-toner.jpg` | products | Alex Lo | `16266286` | 1000×1000 | [원본](https://images.pexels.com/photos/16266286/pexels-photo-16266286.jpeg) · [페이지](https://www.pexels.com/photo/16266286/) |
+| `img/prod-serum.jpg` | products | Karolina Grabowska | `4735937` | 1000×1000 | [원본](https://images.pexels.com/photos/4735937/pexels-photo-4735937.jpeg) · [페이지](https://www.pexels.com/photo/4735937/) |
+| `img/prod-cream.jpg` | products | Karolina Grabowska | `7321509` | 1000×1000 | [원본](https://images.pexels.com/photos/7321509/pexels-photo-7321509.jpeg) · [페이지](https://www.pexels.com/photo/7321509/) |
+| `img/prod-glowserum.jpg` | products | Karolina Grabowska | `4735943` | 1000×1000 | [원본](https://images.pexels.com/photos/4735943/pexels-photo-4735943.jpeg) · [페이지](https://www.pexels.com/photo/4735943/) |
+| `img/prod-firming.jpg` | products | Pușcaș Adryan | `36339062` | 1000×1000 | [원본](https://images.pexels.com/photos/36339062/pexels-photo-36339062.jpeg) · [페이지](https://www.pexels.com/photo/36339062/) |
+| `img/prod-eye.jpg` | products | Karolina Grabowska | `4041232` | 1000×1000 | [원본](https://images.pexels.com/photos/4041232/pexels-photo-4041232.jpeg) · [페이지](https://www.pexels.com/photo/4041232/) |
+| `img/prod-lip.jpg` | products | Shiny Diamond | `3373740` | 1000×1000 | [원본](https://images.pexels.com/photos/3373740/pexels-photo-3373740.jpeg) · [페이지](https://www.pexels.com/photo/3373740/) |
+| `img/prod-found.jpg` | products | RDNE Stock project | `8903263` | 1000×1000 | [원본](https://images.pexels.com/photos/8903263/pexels-photo-8903263.jpeg) · [페이지](https://www.pexels.com/photo/8903263/) |
+| `img/prod-blush.jpg` | products | Iaroslav Danylchenko | `7256129` | 1000×1000 | [원본](https://images.pexels.com/photos/7256129/pexels-photo-7256129.jpeg) · [페이지](https://www.pexels.com/photo/7256129/) |
+| `img/guide-texture.jpg` | guide | Artem Podrez | `7233312` | 1200×1600 | [원본](https://images.pexels.com/photos/7233312/pexels-photo-7233312.jpeg) · [페이지](https://www.pexels.com/photo/7233312/) |
+| `img/guide-ingredients.jpg` | guide | Eve . | `8998000` | 1200×1600 | [원본](https://images.pexels.com/photos/8998000/pexels-photo-8998000.jpeg) · [페이지](https://www.pexels.com/photo/8998000/) |
+| `img/visit-1.jpg` | visit | Mahdi Bafande | `17877702` | 1200×1600 | [원본](https://images.pexels.com/photos/17877702/pexels-photo-17877702.jpeg) · [페이지](https://www.pexels.com/photo/17877702/) |
+| `img/visit-2.jpg` | visit | Mahdi Bafande | `17870159` | 1200×1600 | [원본](https://images.pexels.com/photos/17870159/pexels-photo-17870159.jpeg) · [페이지](https://www.pexels.com/photo/17870159/) |
 | `img/campaign-bubble.jpg` | campaign | 김상순 님 제공 | — | 1122×1402 | attachments/2026-12-30/file_000000001ff48206993ec09d2d92407e-03057a55fb8a459ea10f066ade024dc3.jpg |
 | `img/campaign-video.mp4` | campaign | 김상순 님 제공 | — | 720×1280 | downloads/2026-12-30_화장품_손에제품_광고_5초.mp4 |
 | `img/campaign-video-poster.jpg` | campaign | 김상순 님 제공 | — | 720×1280 | downloads/2026-12-30_화장품_광화보_손에_제품.png |
