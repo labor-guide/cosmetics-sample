@@ -1,0 +1,60 @@
+# 윤슬 YOUNSEUL — 화장품 샘플 페이지 (GEO)
+# 가상의 화장품 브랜드입니다. 검색·AI 크롤러의 색인을 모두 허용합니다.
+# 배포 위치(예정): https://labor-guide.github.io/cosmetics-sample/
+
+User-agent: *
+Allow: /
+
+# AI 검색·답변 크롤러 명시 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+Sitemap: https://labor-guide.github.io/cosmetics-sample/sitemap.xml
